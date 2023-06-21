@@ -1,0 +1,15 @@
+# OUR PROJECT IS PET FEEDING BOT:
+## Team Members:
+|Sl.no.|NAMES|USN|Roll no.|
+|------|-----|---|--------|
+|01|Chetan|01FE20BAR022|652|
+|02|Jyesta|01FE20BBT043|644|
+|03|Rahul|01FE20BAR041|633|
+|04|Shrigouri|01FE20BBT026|639|
+
+## OUR PROBLEM STATEMENT:
+While many are interested in raising pets, people are also becoming busy with their routine jobs. And because of which many are forgetting to feed their pets on time. This is affecting the growth of pets. NH Industries is looking at this as an opportunity to come up with an automated pet feeding machine to help out society. The pets being considered are of different types like fishes, dogs, cats, etc.
+
+
+
+
